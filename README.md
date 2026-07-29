@@ -22,8 +22,6 @@ A visually rich, single-page skincare brand website built with vanilla HTML, CSS
 - **HTML**
 - **CSS** (custom properties, responsive layout, no framework)
 - **JavaScript **
-- [GSAP 3.12.5](https://gsap.com/) + ScrollTrigger — for animations
-- [Google Fonts](https://fonts.google.com/) — Fraunces & Inter
 
 ## Project Structure
 
