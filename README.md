@@ -1,123 +1,68 @@
-#  Glowvera — Modern Beauty & Wellness Experience
+# Glowera — Skin, Distilled 
 
-Glowvera is a modern beauty and wellness platform designed to create a smooth, elegant, and personalized experience for users.
+A visually rich, single-page skincare brand website built with vanilla HTML, CSS, and JavaScript, featuring smooth GSAP-powered animations, an interactive shopping cart, wishlist, and checkout flow.
 
-The goal behind Glowvera is to combine a beautiful user interface with a seamless browsing experience, making it easier for users to explore beauty products, services, and wellness solutions in one place.
+##  Features
 
-This project focuses on clean design, user-friendly interactions, and creating a premium digital experience.
+- **Animated preloader** with progress counter and reveal curtain
+- **Sticky, scroll-aware navbar** with blur/backdrop effect
+- **Hero section** with parallax mouse movement and staggered text reveals
+- **3D interactive product jar** — drag to rotate, auto-spins on idle
+- **Ritual video section** with mute/unmute toggle
+- **Bestsellers grid** rendered dynamically from a product data array
+- **Shopping cart & wishlist drawers** with add/remove functionality
+- **Checkout modal** with form validation and a success state
+- **Newsletter subscription** form
+- **Scroll-triggered reveal animations** using GSAP's ScrollTrigger
+- **Magnetic buttons** that follow the cursor on hover
+- Fully **responsive design** with `prefers-reduced-motion` support for accessibility
 
-##  About Glowvera
+##  Built With
 
-Glowvera is built with the idea of making online beauty and wellness experiences more simple, engaging, and visually appealing.
-
-From exploring products to discovering beauty inspirations, Glowvera provides users with a smooth platform where design meets functionality.
-
-## Features
-
-###  Elegant User Interface
-- Modern and visually appealing design.
-- Responsive layout for different screen sizes.
-- Smooth navigation and user experience.
-
-###  Product Showcase
-- Display beauty and wellness products in an organized way.
-- Easy browsing experience with clean product sections.
-- Highlight featured and trending items.
-
-### Responsive Design
-- Optimized for desktop, tablet, and mobile devices.
-- Ensures a consistent experience across platforms.
-
-### User-Focused Experience
-- Simple and intuitive interface.
-- Designed with attention to details, colors, and overall aesthetics.
-
-
-
-##  Tech Stack
-
-**Frontend**
-- JavaScript
-- HTML
-- CSS
-
-
-**Tools**
-- Git & GitHub
-- VS Code
-
-
+- **HTML**
+- **CSS** (custom properties, responsive layout, no framework)
+- **JavaScript **
+- [GSAP 3.12.5](https://gsap.com/) + ScrollTrigger — for animations
+- [Google Fonts](https://fonts.google.com/) — Fraunces & Inter
 
 ## Project Structure
 
 ```
-Glowvera/
-│
-├─index.html
-└── README.md
+glowera/
+├── index.html      # Page markup
+├── style.css        # All styling
+├── script.js         # Cart, wishlist, checkout & animation logic
+└── README.md        # Project documentation
 ```
 
+##  Getting Started
 
+No build tools or dependencies to install — this is a static site.
 
-## ⚙️ Getting Started
+1. Clone the repository
+   ```bash
+   git clone https://github.com/<your-username>/glowera.git
+   cd glowera
+   ```
+2. Open `index.html` directly in your browser, **or** serve it locally:
+   ```bash
+   npx serve .
+   ```
+   (or use the VS Code "Live Server" extension)
 
-To run Glowvera locally:
+##  Deployment
 
-### Clone the repository
+This project can be deployed for free using **GitHub Pages**:
 
-```bash
-git clone https://github.com/your-username/Glowvera.git
-```
+1. Push the project to a GitHub repository.
+2. Go to **Settings → Pages**.
+3. Under "Source," select the `main` branch and `/ (root)` folder.
+4. Save — your site will be live at `https://<your-username>.github.io/<repo-name>/`.
 
-### Navigate to the project
+## License
 
-```bash
-cd Glowvera
-```
+This project is open source and available for personal or educational use. Feel free to customize it for your own brand.
 
-### Install dependencies
+##  Author
 
-```bash
-npm install
-```
-
-### Start the development server
-
-```bash
-npm run dev
-```
-
-The project will run locally on your development server.
-
-##  Project Status
-
-Glowvera is an ongoing project where new improvements, features, and design enhancements are continuously being added.
-
-The focus is on creating a polished, smooth, and enjoyable user experience.
-
-##  Future Improvements
-
-Planned improvements include:
-
--  Shopping cart and checkout functionality
--  User authentication
--  Product reviews and ratings
--  Personalized recommendations
--  Order tracking
-- Improved mobile experience
-
-
-
-## Feedback & Contributions
-
-Feedback and suggestions are always welcome.
-
-If you have ideas, improvements, or suggestions, feel free to share them or contribute to the project.
-
-## 👩‍💻 Built By: **Surbhi Soni**
-
-GitHub: https://github.com/SurbhiSoni1
-
----
-
-⭐ If you like Glowvera, consider giving it a star!
+Made with care by you — customize this section with your name and links!
